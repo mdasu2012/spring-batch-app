@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: Spring-Batch-Processing
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spring_batch?createDatabaseIfNotExist=true
+    username: postgres
+    password: Startup@5050
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  batch:
+    job:
+      name: importCustomers
+      enabled: false
+    jdbc:
+      initialize-schema: ALWAYS
+    sql:
+      init:
+        mode: always
+
+
+# DISBLE JOB RUN ATE START UP
+
+
+

@@ -1,0 +1,501 @@
+customerId,firstName,lastName,email,phone,address,city,state,postalCode,customerSegment,status,registrationDate
+5001,Aarav,Sharma,aarav.sharma1@example.com,+919000000001,"1, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-01-12
+5002,Diya,Gupta,diya.gupta2@example.com,+919000000002,"2, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-01-23
+5003,Vihaan,Chowdhury,vihaan.chowdhury3@example.com,+919000000003,"3, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-02-03
+5004,Ananya,Reddy,ananya.reddy4@example.com,+919000000004,"4, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-02-14
+5005,Ishaan,Iyer,ishaan.iyer5@example.com,+919000000005,"5, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-02-25
+5006,Meera,Kulkarni,meera.kulkarni6@example.com,+919000000006,"6, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-03-07
+5007,Aditya,Patel,aditya.patel7@example.com,+919000000007,"7, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-03-18
+5008,Saanvi,Singh,saanvi.singh8@example.com,+919000000008,"8, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-03-29
+5009,Arjun,Bansal,arjun.bansal9@example.com,+919000000009,"9, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-04-09
+5010,Aadhya,Kumar,aadhya.kumar10@example.com,+919000000010,"10, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2020-04-20
+5011,Reyansh,Das,reyansh.das11@example.com,+919000000011,"11, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2020-05-01
+5012,Kiara,Shah,kiara.shah12@example.com,+919000000012,"12, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2020-05-12
+5013,Kabir,Verma,kabir.verma13@example.com,+919000000013,"13, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2020-05-23
+5014,Ira,Joshi,ira.joshi14@example.com,+919000000014,"14, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2020-06-03
+5015,Atharv,Pillai,atharv.pillai15@example.com,+919000000015,"15, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2020-06-14
+5016,Myra,Nair,myra.nair16@example.com,+919000000016,"16, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2020-06-25
+5017,Dev,Mishra,dev.mishra17@example.com,+919000000017,"17, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2020-07-06
+5018,Pari,Fernandes,pari.fernandes18@example.com,+919000000018,"18, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2020-07-17
+5019,Rudra,Rao,rudra.rao19@example.com,+919000000019,"19, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2020-07-28
+5020,Tara,Menon,tara.menon20@example.com,+919000000020,"20, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2020-08-08
+5021,Ayaan,Sharma,ayaan.sharma21@example.com,+919000000021,"21, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-08-19
+5022,Nisha,Gupta,nisha.gupta22@example.com,+919000000022,"22, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-08-30
+5023,Karthik,Chowdhury,karthik.chowdhury23@example.com,+919000000023,"23, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-09-10
+5024,Pooja,Reddy,pooja.reddy24@example.com,+919000000024,"24, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-09-21
+5025,Rohan,Iyer,rohan.iyer25@example.com,+919000000025,"25, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-10-02
+5026,Sneha,Kulkarni,sneha.kulkarni26@example.com,+919000000026,"26, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-10-13
+5027,Varun,Patel,varun.patel27@example.com,+919000000027,"27, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-10-24
+5028,Kavya,Singh,kavya.singh28@example.com,+919000000028,"28, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-11-04
+5029,Rahul,Bansal,rahul.bansal29@example.com,+919000000029,"29, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-11-15
+5030,Neha,Kumar,neha.kumar30@example.com,+919000000030,"30, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2020-11-26
+5031,Aarav,Das,aarav.das31@example.com,+919000000031,"31, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2020-12-07
+5032,Diya,Shah,diya.shah32@example.com,+919000000032,"32, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2020-12-18
+5033,Vihaan,Verma,vihaan.verma33@example.com,+919000000033,"33, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2020-12-29
+5034,Ananya,Joshi,ananya.joshi34@example.com,+919000000034,"34, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-01-09
+5035,Ishaan,Pillai,ishaan.pillai35@example.com,+919000000035,"35, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-01-20
+5036,Meera,Nair,meera.nair36@example.com,+919000000036,"36, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-01-31
+5037,Aditya,Mishra,aditya.mishra37@example.com,+919000000037,"37, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-02-11
+5038,Saanvi,Fernandes,saanvi.fernandes38@example.com,+919000000038,"38, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-02-22
+5039,Arjun,Rao,arjun.rao39@example.com,+919000000039,"39, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-03-05
+5040,Aadhya,Menon,aadhya.menon40@example.com,+919000000040,"40, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-03-16
+5041,Reyansh,Sharma,reyansh.sharma41@example.com,+919000000041,"41, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2021-03-27
+5042,Kiara,Gupta,kiara.gupta42@example.com,+919000000042,"42, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2021-04-07
+5043,Kabir,Chowdhury,kabir.chowdhury43@example.com,+919000000043,"43, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2021-04-18
+5044,Ira,Reddy,ira.reddy44@example.com,+919000000044,"44, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2021-04-29
+5045,Atharv,Iyer,atharv.iyer45@example.com,+919000000045,"45, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2021-05-10
+5046,Myra,Kulkarni,myra.kulkarni46@example.com,+919000000046,"46, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2021-05-21
+5047,Dev,Patel,dev.patel47@example.com,+919000000047,"47, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2021-06-01
+5048,Pari,Singh,pari.singh48@example.com,+919000000048,"48, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2021-06-12
+5049,Rudra,Bansal,rudra.bansal49@example.com,+919000000049,"49, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2021-06-23
+5050,Tara,Kumar,tara.kumar50@example.com,+919000000050,"50, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2021-07-04
+5051,Ayaan,Das,ayaan.das51@example.com,+919000000051,"51, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2021-07-15
+5052,Nisha,Shah,nisha.shah52@example.com,+919000000052,"52, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2021-07-26
+5053,Karthik,Verma,karthik.verma53@example.com,+919000000053,"53, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2021-08-06
+5054,Pooja,Joshi,pooja.joshi54@example.com,+919000000054,"54, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-08-17
+5055,Rohan,Pillai,rohan.pillai55@example.com,+919000000055,"55, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-08-28
+5056,Sneha,Nair,sneha.nair56@example.com,+919000000056,"56, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-09-08
+5057,Varun,Mishra,varun.mishra57@example.com,+919000000057,"57, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-09-19
+5058,Kavya,Fernandes,kavya.fernandes58@example.com,+919000000058,"58, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-09-30
+5059,Rahul,Rao,rahul.rao59@example.com,+919000000059,"59, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-10-11
+5060,Neha,Menon,neha.menon60@example.com,+919000000060,"60, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-10-22
+5061,Aarav,Sharma,aarav.sharma61@example.com,+919000000061,"61, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2021-11-02
+5062,Diya,Gupta,diya.gupta62@example.com,+919000000062,"62, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2021-11-13
+5063,Vihaan,Chowdhury,vihaan.chowdhury63@example.com,+919000000063,"63, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2021-11-24
+5064,Ananya,Reddy,ananya.reddy64@example.com,+919000000064,"64, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2021-12-05
+5065,Ishaan,Iyer,ishaan.iyer65@example.com,+919000000065,"65, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2021-12-16
+5066,Meera,Kulkarni,meera.kulkarni66@example.com,+919000000066,"66, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2021-12-27
+5067,Aditya,Patel,aditya.patel67@example.com,+919000000067,"67, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2022-01-07
+5068,Saanvi,Singh,saanvi.singh68@example.com,+919000000068,"68, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2022-01-18
+5069,Arjun,Bansal,arjun.bansal69@example.com,+919000000069,"69, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2022-01-29
+5070,Aadhya,Kumar,aadhya.kumar70@example.com,+919000000070,"70, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2022-02-09
+5071,Reyansh,Das,reyansh.das71@example.com,+919000000071,"71, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2022-02-20
+5072,Kiara,Shah,kiara.shah72@example.com,+919000000072,"72, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2022-03-03
+5073,Kabir,Verma,kabir.verma73@example.com,+919000000073,"73, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2022-03-14
+5074,Ira,Joshi,ira.joshi74@example.com,+919000000074,"74, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2022-03-25
+5075,Atharv,Pillai,atharv.pillai75@example.com,+919000000075,"75, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2022-04-05
+5076,Myra,Nair,myra.nair76@example.com,+919000000076,"76, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2022-04-16
+5077,Dev,Mishra,dev.mishra77@example.com,+919000000077,"77, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2022-04-27
+5078,Pari,Fernandes,pari.fernandes78@example.com,+919000000078,"78, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2022-05-08
+5079,Rudra,Rao,rudra.rao79@example.com,+919000000079,"79, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2022-05-19
+5080,Tara,Menon,tara.menon80@example.com,+919000000080,"80, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2022-05-30
+5081,Ayaan,Sharma,ayaan.sharma81@example.com,+919000000081,"81, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2022-06-10
+5082,Nisha,Gupta,nisha.gupta82@example.com,+919000000082,"82, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2022-06-21
+5083,Karthik,Chowdhury,karthik.chowdhury83@example.com,+919000000083,"83, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2022-07-02
+5084,Pooja,Reddy,pooja.reddy84@example.com,+919000000084,"84, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2022-07-13
+5085,Rohan,Iyer,rohan.iyer85@example.com,+919000000085,"85, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2022-07-24
+5086,Sneha,Kulkarni,sneha.kulkarni86@example.com,+919000000086,"86, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2022-08-04
+5087,Varun,Patel,varun.patel87@example.com,+919000000087,"87, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2022-08-15
+5088,Kavya,Singh,kavya.singh88@example.com,+919000000088,"88, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2022-08-26
+5089,Rahul,Bansal,rahul.bansal89@example.com,+919000000089,"89, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2022-09-06
+5090,Neha,Kumar,neha.kumar90@example.com,+919000000090,"90, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2022-09-17
+5091,Aarav,Das,aarav.das91@example.com,+919000000091,"91, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2022-09-28
+5092,Diya,Shah,diya.shah92@example.com,+919000000092,"92, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2022-10-09
+5093,Vihaan,Verma,vihaan.verma93@example.com,+919000000093,"93, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2022-10-20
+5094,Ananya,Joshi,ananya.joshi94@example.com,+919000000094,"94, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2022-10-31
+5095,Ishaan,Pillai,ishaan.pillai95@example.com,+919000000095,"95, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2022-11-11
+5096,Meera,Nair,meera.nair96@example.com,+919000000096,"96, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2022-11-22
+5097,Aditya,Mishra,aditya.mishra97@example.com,+919000000097,"97, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2022-12-03
+5098,Saanvi,Fernandes,saanvi.fernandes98@example.com,+919000000098,"98, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2022-12-14
+5099,Arjun,Rao,arjun.rao99@example.com,+919000000099,"99, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2022-12-25
+5100,Aadhya,Menon,aadhya.menon100@example.com,+919000000100,"100, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2023-01-05
+5101,Reyansh,Sharma,reyansh.sharma101@example.com,+919000000101,"1, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2023-01-16
+5102,Kiara,Gupta,kiara.gupta102@example.com,+919000000102,"2, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2023-01-27
+5103,Kabir,Chowdhury,kabir.chowdhury103@example.com,+919000000103,"3, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2023-02-07
+5104,Ira,Reddy,ira.reddy104@example.com,+919000000104,"4, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2023-02-18
+5105,Atharv,Iyer,atharv.iyer105@example.com,+919000000105,"5, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2023-03-01
+5106,Myra,Kulkarni,myra.kulkarni106@example.com,+919000000106,"6, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2023-03-12
+5107,Dev,Patel,dev.patel107@example.com,+919000000107,"7, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2023-03-23
+5108,Pari,Singh,pari.singh108@example.com,+919000000108,"8, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2023-04-03
+5109,Rudra,Bansal,rudra.bansal109@example.com,+919000000109,"9, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2023-04-14
+5110,Tara,Kumar,tara.kumar110@example.com,+919000000110,"10, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2023-04-25
+5111,Ayaan,Das,ayaan.das111@example.com,+919000000111,"11, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2023-05-06
+5112,Nisha,Shah,nisha.shah112@example.com,+919000000112,"12, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2023-05-17
+5113,Karthik,Verma,karthik.verma113@example.com,+919000000113,"13, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2023-05-28
+5114,Pooja,Joshi,pooja.joshi114@example.com,+919000000114,"14, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2023-06-08
+5115,Rohan,Pillai,rohan.pillai115@example.com,+919000000115,"15, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2023-06-19
+5116,Sneha,Nair,sneha.nair116@example.com,+919000000116,"16, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2023-06-30
+5117,Varun,Mishra,varun.mishra117@example.com,+919000000117,"17, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2023-07-11
+5118,Kavya,Fernandes,kavya.fernandes118@example.com,+919000000118,"18, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2023-07-22
+5119,Rahul,Rao,rahul.rao119@example.com,+919000000119,"19, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2023-08-02
+5120,Neha,Menon,neha.menon120@example.com,+919000000120,"20, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2023-08-13
+5121,Aarav,Sharma,aarav.sharma121@example.com,+919000000121,"21, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2023-08-24
+5122,Diya,Gupta,diya.gupta122@example.com,+919000000122,"22, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2023-09-04
+5123,Vihaan,Chowdhury,vihaan.chowdhury123@example.com,+919000000123,"23, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2023-09-15
+5124,Ananya,Reddy,ananya.reddy124@example.com,+919000000124,"24, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2023-09-26
+5125,Ishaan,Iyer,ishaan.iyer125@example.com,+919000000125,"25, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2023-10-07
+5126,Meera,Kulkarni,meera.kulkarni126@example.com,+919000000126,"26, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2023-10-18
+5127,Aditya,Patel,aditya.patel127@example.com,+919000000127,"27, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2023-10-29
+5128,Saanvi,Singh,saanvi.singh128@example.com,+919000000128,"28, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2023-11-09
+5129,Arjun,Bansal,arjun.bansal129@example.com,+919000000129,"29, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2023-11-20
+5130,Aadhya,Kumar,aadhya.kumar130@example.com,+919000000130,"30, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2023-12-01
+5131,Reyansh,Das,reyansh.das131@example.com,+919000000131,"31, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2023-12-12
+5132,Kiara,Shah,kiara.shah132@example.com,+919000000132,"32, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2023-12-23
+5133,Kabir,Verma,kabir.verma133@example.com,+919000000133,"33, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2024-01-03
+5134,Ira,Joshi,ira.joshi134@example.com,+919000000134,"34, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2024-01-14
+5135,Atharv,Pillai,atharv.pillai135@example.com,+919000000135,"35, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2024-01-25
+5136,Myra,Nair,myra.nair136@example.com,+919000000136,"36, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2024-02-05
+5137,Dev,Mishra,dev.mishra137@example.com,+919000000137,"37, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2024-02-16
+5138,Pari,Fernandes,pari.fernandes138@example.com,+919000000138,"38, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2024-02-27
+5139,Rudra,Rao,rudra.rao139@example.com,+919000000139,"39, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2024-03-09
+5140,Tara,Menon,tara.menon140@example.com,+919000000140,"40, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2024-03-20
+5141,Ayaan,Sharma,ayaan.sharma141@example.com,+919000000141,"41, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2024-03-31
+5142,Nisha,Gupta,nisha.gupta142@example.com,+919000000142,"42, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2024-04-11
+5143,Karthik,Chowdhury,karthik.chowdhury143@example.com,+919000000143,"43, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2024-04-22
+5144,Pooja,Reddy,pooja.reddy144@example.com,+919000000144,"44, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2024-05-03
+5145,Rohan,Iyer,rohan.iyer145@example.com,+919000000145,"45, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2024-05-14
+5146,Sneha,Kulkarni,sneha.kulkarni146@example.com,+919000000146,"46, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2024-05-25
+5147,Varun,Patel,varun.patel147@example.com,+919000000147,"47, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2024-06-05
+5148,Kavya,Singh,kavya.singh148@example.com,+919000000148,"48, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2024-06-16
+5149,Rahul,Bansal,rahul.bansal149@example.com,+919000000149,"49, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2024-06-27
+5150,Neha,Kumar,neha.kumar150@example.com,+919000000150,"50, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2024-07-08
+5151,Aarav,Das,aarav.das151@example.com,+919000000151,"51, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2024-07-19
+5152,Diya,Shah,diya.shah152@example.com,+919000000152,"52, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2024-07-30
+5153,Vihaan,Verma,vihaan.verma153@example.com,+919000000153,"53, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2024-08-10
+5154,Ananya,Joshi,ananya.joshi154@example.com,+919000000154,"54, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2024-08-21
+5155,Ishaan,Pillai,ishaan.pillai155@example.com,+919000000155,"55, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2024-09-01
+5156,Meera,Nair,meera.nair156@example.com,+919000000156,"56, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2024-09-12
+5157,Aditya,Mishra,aditya.mishra157@example.com,+919000000157,"57, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2024-09-23
+5158,Saanvi,Fernandes,saanvi.fernandes158@example.com,+919000000158,"58, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2024-10-04
+5159,Arjun,Rao,arjun.rao159@example.com,+919000000159,"59, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2024-10-15
+5160,Aadhya,Menon,aadhya.menon160@example.com,+919000000160,"60, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2024-10-26
+5161,Reyansh,Sharma,reyansh.sharma161@example.com,+919000000161,"61, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2024-11-06
+5162,Kiara,Gupta,kiara.gupta162@example.com,+919000000162,"62, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2024-11-17
+5163,Kabir,Chowdhury,kabir.chowdhury163@example.com,+919000000163,"63, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2024-11-28
+5164,Ira,Reddy,ira.reddy164@example.com,+919000000164,"64, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2024-12-09
+5165,Atharv,Iyer,atharv.iyer165@example.com,+919000000165,"65, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2024-12-20
+5166,Myra,Kulkarni,myra.kulkarni166@example.com,+919000000166,"66, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2024-12-31
+5167,Dev,Patel,dev.patel167@example.com,+919000000167,"67, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2025-01-11
+5168,Pari,Singh,pari.singh168@example.com,+919000000168,"68, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2025-01-22
+5169,Rudra,Bansal,rudra.bansal169@example.com,+919000000169,"69, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2025-02-02
+5170,Tara,Kumar,tara.kumar170@example.com,+919000000170,"70, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2025-02-13
+5171,Ayaan,Das,ayaan.das171@example.com,+919000000171,"71, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2025-02-24
+5172,Nisha,Shah,nisha.shah172@example.com,+919000000172,"72, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2025-03-07
+5173,Karthik,Verma,karthik.verma173@example.com,+919000000173,"73, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2025-03-18
+5174,Pooja,Joshi,pooja.joshi174@example.com,+919000000174,"74, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2025-03-29
+5175,Rohan,Pillai,rohan.pillai175@example.com,+919000000175,"75, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2025-04-09
+5176,Sneha,Nair,sneha.nair176@example.com,+919000000176,"76, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2025-04-20
+5177,Varun,Mishra,varun.mishra177@example.com,+919000000177,"77, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2025-05-01
+5178,Kavya,Fernandes,kavya.fernandes178@example.com,+919000000178,"78, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2025-05-12
+5179,Rahul,Rao,rahul.rao179@example.com,+919000000179,"79, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2025-05-23
+5180,Neha,Menon,neha.menon180@example.com,+919000000180,"80, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2025-06-03
+5181,Aarav,Sharma,aarav.sharma181@example.com,+919000000181,"81, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2025-06-14
+5182,Diya,Gupta,diya.gupta182@example.com,+919000000182,"82, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2025-06-25
+5183,Vihaan,Chowdhury,vihaan.chowdhury183@example.com,+919000000183,"83, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2025-07-06
+5184,Ananya,Reddy,ananya.reddy184@example.com,+919000000184,"84, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2025-07-17
+5185,Ishaan,Iyer,ishaan.iyer185@example.com,+919000000185,"85, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2025-07-28
+5186,Meera,Kulkarni,meera.kulkarni186@example.com,+919000000186,"86, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2025-08-08
+5187,Aditya,Patel,aditya.patel187@example.com,+919000000187,"87, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2025-08-19
+5188,Saanvi,Singh,saanvi.singh188@example.com,+919000000188,"88, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2025-08-30
+5189,Arjun,Bansal,arjun.bansal189@example.com,+919000000189,"89, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2025-09-10
+5190,Aadhya,Kumar,aadhya.kumar190@example.com,+919000000190,"90, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2025-09-21
+5191,Reyansh,Das,reyansh.das191@example.com,+919000000191,"91, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2025-10-02
+5192,Kiara,Shah,kiara.shah192@example.com,+919000000192,"92, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2025-10-13
+5193,Kabir,Verma,kabir.verma193@example.com,+919000000193,"93, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2025-10-24
+5194,Ira,Joshi,ira.joshi194@example.com,+919000000194,"94, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2025-11-04
+5195,Atharv,Pillai,atharv.pillai195@example.com,+919000000195,"95, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2025-11-15
+5196,Myra,Nair,myra.nair196@example.com,+919000000196,"96, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2025-11-26
+5197,Dev,Mishra,dev.mishra197@example.com,+919000000197,"97, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2025-12-07
+5198,Pari,Fernandes,pari.fernandes198@example.com,+919000000198,"98, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2025-12-18
+5199,Rudra,Rao,rudra.rao199@example.com,+919000000199,"99, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2025-12-29
+5200,Tara,Menon,tara.menon200@example.com,+919000000200,"100, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2026-01-09
+5201,Ayaan,Sharma,ayaan.sharma201@example.com,+919000000201,"1, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2026-01-20
+5202,Nisha,Gupta,nisha.gupta202@example.com,+919000000202,"2, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2026-01-31
+5203,Karthik,Chowdhury,karthik.chowdhury203@example.com,+919000000203,"3, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2026-02-11
+5204,Pooja,Reddy,pooja.reddy204@example.com,+919000000204,"4, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2026-02-22
+5205,Rohan,Iyer,rohan.iyer205@example.com,+919000000205,"5, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2026-03-05
+5206,Sneha,Kulkarni,sneha.kulkarni206@example.com,+919000000206,"6, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2026-03-16
+5207,Varun,Patel,varun.patel207@example.com,+919000000207,"7, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2026-03-27
+5208,Kavya,Singh,kavya.singh208@example.com,+919000000208,"8, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2026-04-07
+5209,Rahul,Bansal,rahul.bansal209@example.com,+919000000209,"9, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2026-04-18
+5210,Neha,Kumar,neha.kumar210@example.com,+919000000210,"10, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2026-04-29
+5211,Aarav,Das,aarav.das211@example.com,+919000000211,"11, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2026-05-10
+5212,Diya,Shah,diya.shah212@example.com,+919000000212,"12, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2026-05-21
+5213,Vihaan,Verma,vihaan.verma213@example.com,+919000000213,"13, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2026-06-01
+5214,Ananya,Joshi,ananya.joshi214@example.com,+919000000214,"14, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2026-06-12
+5215,Ishaan,Pillai,ishaan.pillai215@example.com,+919000000215,"15, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2026-06-23
+5216,Meera,Nair,meera.nair216@example.com,+919000000216,"16, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2026-07-04
+5217,Aditya,Mishra,aditya.mishra217@example.com,+919000000217,"17, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2026-07-15
+5218,Saanvi,Fernandes,saanvi.fernandes218@example.com,+919000000218,"18, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2026-07-26
+5219,Arjun,Rao,arjun.rao219@example.com,+919000000219,"19, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2020-01-10
+5220,Aadhya,Menon,aadhya.menon220@example.com,+919000000220,"20, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2020-01-21
+5221,Reyansh,Sharma,reyansh.sharma221@example.com,+919000000221,"21, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-02-01
+5222,Kiara,Gupta,kiara.gupta222@example.com,+919000000222,"22, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-02-12
+5223,Kabir,Chowdhury,kabir.chowdhury223@example.com,+919000000223,"23, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-02-23
+5224,Ira,Reddy,ira.reddy224@example.com,+919000000224,"24, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-03-05
+5225,Atharv,Iyer,atharv.iyer225@example.com,+919000000225,"25, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-03-16
+5226,Myra,Kulkarni,myra.kulkarni226@example.com,+919000000226,"26, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-03-27
+5227,Dev,Patel,dev.patel227@example.com,+919000000227,"27, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-04-07
+5228,Pari,Singh,pari.singh228@example.com,+919000000228,"28, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-04-18
+5229,Rudra,Bansal,rudra.bansal229@example.com,+919000000229,"29, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-04-29
+5230,Tara,Kumar,tara.kumar230@example.com,+919000000230,"30, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2020-05-10
+5231,Ayaan,Das,ayaan.das231@example.com,+919000000231,"31, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2020-05-21
+5232,Nisha,Shah,nisha.shah232@example.com,+919000000232,"32, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2020-06-01
+5233,Karthik,Verma,karthik.verma233@example.com,+919000000233,"33, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2020-06-12
+5234,Pooja,Joshi,pooja.joshi234@example.com,+919000000234,"34, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2020-06-23
+5235,Rohan,Pillai,rohan.pillai235@example.com,+919000000235,"35, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2020-07-04
+5236,Sneha,Nair,sneha.nair236@example.com,+919000000236,"36, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2020-07-15
+5237,Varun,Mishra,varun.mishra237@example.com,+919000000237,"37, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2020-07-26
+5238,Kavya,Fernandes,kavya.fernandes238@example.com,+919000000238,"38, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2020-08-06
+5239,Rahul,Rao,rahul.rao239@example.com,+919000000239,"39, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2020-08-17
+5240,Neha,Menon,neha.menon240@example.com,+919000000240,"40, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2020-08-28
+5241,Aarav,Sharma,aarav.sharma241@example.com,+919000000241,"41, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-09-08
+5242,Diya,Gupta,diya.gupta242@example.com,+919000000242,"42, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-09-19
+5243,Vihaan,Chowdhury,vihaan.chowdhury243@example.com,+919000000243,"43, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-09-30
+5244,Ananya,Reddy,ananya.reddy244@example.com,+919000000244,"44, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-10-11
+5245,Ishaan,Iyer,ishaan.iyer245@example.com,+919000000245,"45, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-10-22
+5246,Meera,Kulkarni,meera.kulkarni246@example.com,+919000000246,"46, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-11-02
+5247,Aditya,Patel,aditya.patel247@example.com,+919000000247,"47, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-11-13
+5248,Saanvi,Singh,saanvi.singh248@example.com,+919000000248,"48, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-11-24
+5249,Arjun,Bansal,arjun.bansal249@example.com,+919000000249,"49, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-12-05
+5250,Aadhya,Kumar,aadhya.kumar250@example.com,+919000000250,"50, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2020-12-16
+5251,Reyansh,Das,reyansh.das251@example.com,+919000000251,"51, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2020-12-27
+5252,Kiara,Shah,kiara.shah252@example.com,+919000000252,"52, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2021-01-07
+5253,Kabir,Verma,kabir.verma253@example.com,+919000000253,"53, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2021-01-18
+5254,Ira,Joshi,ira.joshi254@example.com,+919000000254,"54, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-01-29
+5255,Atharv,Pillai,atharv.pillai255@example.com,+919000000255,"55, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-02-09
+5256,Myra,Nair,myra.nair256@example.com,+919000000256,"56, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-02-20
+5257,Dev,Mishra,dev.mishra257@example.com,+919000000257,"57, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-03-03
+5258,Pari,Fernandes,pari.fernandes258@example.com,+919000000258,"58, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-03-14
+5259,Rudra,Rao,rudra.rao259@example.com,+919000000259,"59, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-03-25
+5260,Tara,Menon,tara.menon260@example.com,+919000000260,"60, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-04-05
+5261,Ayaan,Sharma,ayaan.sharma261@example.com,+919000000261,"61, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2021-04-16
+5262,Nisha,Gupta,nisha.gupta262@example.com,+919000000262,"62, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2021-04-27
+5263,Karthik,Chowdhury,karthik.chowdhury263@example.com,+919000000263,"63, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2021-05-08
+5264,Pooja,Reddy,pooja.reddy264@example.com,+919000000264,"64, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2021-05-19
+5265,Rohan,Iyer,rohan.iyer265@example.com,+919000000265,"65, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2021-05-30
+5266,Sneha,Kulkarni,sneha.kulkarni266@example.com,+919000000266,"66, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2021-06-10
+5267,Varun,Patel,varun.patel267@example.com,+919000000267,"67, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2021-06-21
+5268,Kavya,Singh,kavya.singh268@example.com,+919000000268,"68, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2021-07-02
+5269,Rahul,Bansal,rahul.bansal269@example.com,+919000000269,"69, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2021-07-13
+5270,Neha,Kumar,neha.kumar270@example.com,+919000000270,"70, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2021-07-24
+5271,Aarav,Das,aarav.das271@example.com,+919000000271,"71, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2021-08-04
+5272,Diya,Shah,diya.shah272@example.com,+919000000272,"72, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2021-08-15
+5273,Vihaan,Verma,vihaan.verma273@example.com,+919000000273,"73, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2021-08-26
+5274,Ananya,Joshi,ananya.joshi274@example.com,+919000000274,"74, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-09-06
+5275,Ishaan,Pillai,ishaan.pillai275@example.com,+919000000275,"75, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-09-17
+5276,Meera,Nair,meera.nair276@example.com,+919000000276,"76, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-09-28
+5277,Aditya,Mishra,aditya.mishra277@example.com,+919000000277,"77, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-10-09
+5278,Saanvi,Fernandes,saanvi.fernandes278@example.com,+919000000278,"78, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-10-20
+5279,Arjun,Rao,arjun.rao279@example.com,+919000000279,"79, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-10-31
+5280,Aadhya,Menon,aadhya.menon280@example.com,+919000000280,"80, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-11-11
+5281,Reyansh,Sharma,reyansh.sharma281@example.com,+919000000281,"81, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2021-11-22
+5282,Kiara,Gupta,kiara.gupta282@example.com,+919000000282,"82, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2021-12-03
+5283,Kabir,Chowdhury,kabir.chowdhury283@example.com,+919000000283,"83, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2021-12-14
+5284,Ira,Reddy,ira.reddy284@example.com,+919000000284,"84, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2021-12-25
+5285,Atharv,Iyer,atharv.iyer285@example.com,+919000000285,"85, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2022-01-05
+5286,Myra,Kulkarni,myra.kulkarni286@example.com,+919000000286,"86, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2022-01-16
+5287,Dev,Patel,dev.patel287@example.com,+919000000287,"87, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2022-01-27
+5288,Pari,Singh,pari.singh288@example.com,+919000000288,"88, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2022-02-07
+5289,Rudra,Bansal,rudra.bansal289@example.com,+919000000289,"89, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2022-02-18
+5290,Tara,Kumar,tara.kumar290@example.com,+919000000290,"90, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2022-03-01
+5291,Ayaan,Das,ayaan.das291@example.com,+919000000291,"91, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2022-03-12
+5292,Nisha,Shah,nisha.shah292@example.com,+919000000292,"92, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2022-03-23
+5293,Karthik,Verma,karthik.verma293@example.com,+919000000293,"93, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2022-04-03
+5294,Pooja,Joshi,pooja.joshi294@example.com,+919000000294,"94, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2022-04-14
+5295,Rohan,Pillai,rohan.pillai295@example.com,+919000000295,"95, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2022-04-25
+5296,Sneha,Nair,sneha.nair296@example.com,+919000000296,"96, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2022-05-06
+5297,Varun,Mishra,varun.mishra297@example.com,+919000000297,"97, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2022-05-17
+5298,Kavya,Fernandes,kavya.fernandes298@example.com,+919000000298,"98, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2022-05-28
+5299,Rahul,Rao,rahul.rao299@example.com,+919000000299,"99, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2022-06-08
+5300,Neha,Menon,neha.menon300@example.com,+919000000300,"100, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2022-06-19
+5301,Aarav,Sharma,aarav.sharma301@example.com,+919000000301,"1, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2022-06-30
+5302,Diya,Gupta,diya.gupta302@example.com,+919000000302,"2, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2022-07-11
+5303,Vihaan,Chowdhury,vihaan.chowdhury303@example.com,+919000000303,"3, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2022-07-22
+5304,Ananya,Reddy,ananya.reddy304@example.com,+919000000304,"4, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2022-08-02
+5305,Ishaan,Iyer,ishaan.iyer305@example.com,+919000000305,"5, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2022-08-13
+5306,Meera,Kulkarni,meera.kulkarni306@example.com,+919000000306,"6, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2022-08-24
+5307,Aditya,Patel,aditya.patel307@example.com,+919000000307,"7, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2022-09-04
+5308,Saanvi,Singh,saanvi.singh308@example.com,+919000000308,"8, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2022-09-15
+5309,Arjun,Bansal,arjun.bansal309@example.com,+919000000309,"9, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2022-09-26
+5310,Aadhya,Kumar,aadhya.kumar310@example.com,+919000000310,"10, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2022-10-07
+5311,Reyansh,Das,reyansh.das311@example.com,+919000000311,"11, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2022-10-18
+5312,Kiara,Shah,kiara.shah312@example.com,+919000000312,"12, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2022-10-29
+5313,Kabir,Verma,kabir.verma313@example.com,+919000000313,"13, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2022-11-09
+5314,Ira,Joshi,ira.joshi314@example.com,+919000000314,"14, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2022-11-20
+5315,Atharv,Pillai,atharv.pillai315@example.com,+919000000315,"15, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2022-12-01
+5316,Myra,Nair,myra.nair316@example.com,+919000000316,"16, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2022-12-12
+5317,Dev,Mishra,dev.mishra317@example.com,+919000000317,"17, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2022-12-23
+5318,Pari,Fernandes,pari.fernandes318@example.com,+919000000318,"18, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2023-01-03
+5319,Rudra,Rao,rudra.rao319@example.com,+919000000319,"19, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2023-01-14
+5320,Tara,Menon,tara.menon320@example.com,+919000000320,"20, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2023-01-25
+5321,Ayaan,Sharma,ayaan.sharma321@example.com,+919000000321,"21, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2023-02-05
+5322,Nisha,Gupta,nisha.gupta322@example.com,+919000000322,"22, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2023-02-16
+5323,Karthik,Chowdhury,karthik.chowdhury323@example.com,+919000000323,"23, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2023-02-27
+5324,Pooja,Reddy,pooja.reddy324@example.com,+919000000324,"24, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2023-03-10
+5325,Rohan,Iyer,rohan.iyer325@example.com,+919000000325,"25, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2023-03-21
+5326,Sneha,Kulkarni,sneha.kulkarni326@example.com,+919000000326,"26, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2023-04-01
+5327,Varun,Patel,varun.patel327@example.com,+919000000327,"27, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2023-04-12
+5328,Kavya,Singh,kavya.singh328@example.com,+919000000328,"28, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2023-04-23
+5329,Rahul,Bansal,rahul.bansal329@example.com,+919000000329,"29, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2023-05-04
+5330,Neha,Kumar,neha.kumar330@example.com,+919000000330,"30, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2023-05-15
+5331,Aarav,Das,aarav.das331@example.com,+919000000331,"31, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2023-05-26
+5332,Diya,Shah,diya.shah332@example.com,+919000000332,"32, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2023-06-06
+5333,Vihaan,Verma,vihaan.verma333@example.com,+919000000333,"33, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2023-06-17
+5334,Ananya,Joshi,ananya.joshi334@example.com,+919000000334,"34, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2023-06-28
+5335,Ishaan,Pillai,ishaan.pillai335@example.com,+919000000335,"35, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2023-07-09
+5336,Meera,Nair,meera.nair336@example.com,+919000000336,"36, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2023-07-20
+5337,Aditya,Mishra,aditya.mishra337@example.com,+919000000337,"37, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2023-07-31
+5338,Saanvi,Fernandes,saanvi.fernandes338@example.com,+919000000338,"38, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2023-08-11
+5339,Arjun,Rao,arjun.rao339@example.com,+919000000339,"39, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2023-08-22
+5340,Aadhya,Menon,aadhya.menon340@example.com,+919000000340,"40, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2023-09-02
+5341,Reyansh,Sharma,reyansh.sharma341@example.com,+919000000341,"41, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2023-09-13
+5342,Kiara,Gupta,kiara.gupta342@example.com,+919000000342,"42, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2023-09-24
+5343,Kabir,Chowdhury,kabir.chowdhury343@example.com,+919000000343,"43, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2023-10-05
+5344,Ira,Reddy,ira.reddy344@example.com,+919000000344,"44, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2023-10-16
+5345,Atharv,Iyer,atharv.iyer345@example.com,+919000000345,"45, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2023-10-27
+5346,Myra,Kulkarni,myra.kulkarni346@example.com,+919000000346,"46, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2023-11-07
+5347,Dev,Patel,dev.patel347@example.com,+919000000347,"47, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2023-11-18
+5348,Pari,Singh,pari.singh348@example.com,+919000000348,"48, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2023-11-29
+5349,Rudra,Bansal,rudra.bansal349@example.com,+919000000349,"49, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2023-12-10
+5350,Tara,Kumar,tara.kumar350@example.com,+919000000350,"50, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2023-12-21
+5351,Ayaan,Das,ayaan.das351@example.com,+919000000351,"51, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2024-01-01
+5352,Nisha,Shah,nisha.shah352@example.com,+919000000352,"52, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2024-01-12
+5353,Karthik,Verma,karthik.verma353@example.com,+919000000353,"53, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2024-01-23
+5354,Pooja,Joshi,pooja.joshi354@example.com,+919000000354,"54, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2024-02-03
+5355,Rohan,Pillai,rohan.pillai355@example.com,+919000000355,"55, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2024-02-14
+5356,Sneha,Nair,sneha.nair356@example.com,+919000000356,"56, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2024-02-25
+5357,Varun,Mishra,varun.mishra357@example.com,+919000000357,"57, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2024-03-07
+5358,Kavya,Fernandes,kavya.fernandes358@example.com,+919000000358,"58, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2024-03-18
+5359,Rahul,Rao,rahul.rao359@example.com,+919000000359,"59, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2024-03-29
+5360,Neha,Menon,neha.menon360@example.com,+919000000360,"60, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2024-04-09
+5361,Aarav,Sharma,aarav.sharma361@example.com,+919000000361,"61, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2024-04-20
+5362,Diya,Gupta,diya.gupta362@example.com,+919000000362,"62, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2024-05-01
+5363,Vihaan,Chowdhury,vihaan.chowdhury363@example.com,+919000000363,"63, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2024-05-12
+5364,Ananya,Reddy,ananya.reddy364@example.com,+919000000364,"64, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2024-05-23
+5365,Ishaan,Iyer,ishaan.iyer365@example.com,+919000000365,"65, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2024-06-03
+5366,Meera,Kulkarni,meera.kulkarni366@example.com,+919000000366,"66, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2024-06-14
+5367,Aditya,Patel,aditya.patel367@example.com,+919000000367,"67, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2024-06-25
+5368,Saanvi,Singh,saanvi.singh368@example.com,+919000000368,"68, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2024-07-06
+5369,Arjun,Bansal,arjun.bansal369@example.com,+919000000369,"69, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2024-07-17
+5370,Aadhya,Kumar,aadhya.kumar370@example.com,+919000000370,"70, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2024-07-28
+5371,Reyansh,Das,reyansh.das371@example.com,+919000000371,"71, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2024-08-08
+5372,Kiara,Shah,kiara.shah372@example.com,+919000000372,"72, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2024-08-19
+5373,Kabir,Verma,kabir.verma373@example.com,+919000000373,"73, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2024-08-30
+5374,Ira,Joshi,ira.joshi374@example.com,+919000000374,"74, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2024-09-10
+5375,Atharv,Pillai,atharv.pillai375@example.com,+919000000375,"75, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2024-09-21
+5376,Myra,Nair,myra.nair376@example.com,+919000000376,"76, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2024-10-02
+5377,Dev,Mishra,dev.mishra377@example.com,+919000000377,"77, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2024-10-13
+5378,Pari,Fernandes,pari.fernandes378@example.com,+919000000378,"78, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2024-10-24
+5379,Rudra,Rao,rudra.rao379@example.com,+919000000379,"79, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2024-11-04
+5380,Tara,Menon,tara.menon380@example.com,+919000000380,"80, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2024-11-15
+5381,Ayaan,Sharma,ayaan.sharma381@example.com,+919000000381,"81, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2024-11-26
+5382,Nisha,Gupta,nisha.gupta382@example.com,+919000000382,"82, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2024-12-07
+5383,Karthik,Chowdhury,karthik.chowdhury383@example.com,+919000000383,"83, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2024-12-18
+5384,Pooja,Reddy,pooja.reddy384@example.com,+919000000384,"84, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2024-12-29
+5385,Rohan,Iyer,rohan.iyer385@example.com,+919000000385,"85, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2025-01-09
+5386,Sneha,Kulkarni,sneha.kulkarni386@example.com,+919000000386,"86, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2025-01-20
+5387,Varun,Patel,varun.patel387@example.com,+919000000387,"87, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2025-01-31
+5388,Kavya,Singh,kavya.singh388@example.com,+919000000388,"88, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2025-02-11
+5389,Rahul,Bansal,rahul.bansal389@example.com,+919000000389,"89, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2025-02-22
+5390,Neha,Kumar,neha.kumar390@example.com,+919000000390,"90, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2025-03-05
+5391,Aarav,Das,aarav.das391@example.com,+919000000391,"91, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2025-03-16
+5392,Diya,Shah,diya.shah392@example.com,+919000000392,"92, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2025-03-27
+5393,Vihaan,Verma,vihaan.verma393@example.com,+919000000393,"93, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2025-04-07
+5394,Ananya,Joshi,ananya.joshi394@example.com,+919000000394,"94, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2025-04-18
+5395,Ishaan,Pillai,ishaan.pillai395@example.com,+919000000395,"95, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2025-04-29
+5396,Meera,Nair,meera.nair396@example.com,+919000000396,"96, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2025-05-10
+5397,Aditya,Mishra,aditya.mishra397@example.com,+919000000397,"97, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2025-05-21
+5398,Saanvi,Fernandes,saanvi.fernandes398@example.com,+919000000398,"98, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2025-06-01
+5399,Arjun,Rao,arjun.rao399@example.com,+919000000399,"99, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2025-06-12
+5400,Aadhya,Menon,aadhya.menon400@example.com,+919000000400,"100, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2025-06-23
+5401,Reyansh,Sharma,reyansh.sharma401@example.com,+919000000401,"1, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2025-07-04
+5402,Kiara,Gupta,kiara.gupta402@example.com,+919000000402,"2, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2025-07-15
+5403,Kabir,Chowdhury,kabir.chowdhury403@example.com,+919000000403,"3, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2025-07-26
+5404,Ira,Reddy,ira.reddy404@example.com,+919000000404,"4, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2025-08-06
+5405,Atharv,Iyer,atharv.iyer405@example.com,+919000000405,"5, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2025-08-17
+5406,Myra,Kulkarni,myra.kulkarni406@example.com,+919000000406,"6, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2025-08-28
+5407,Dev,Patel,dev.patel407@example.com,+919000000407,"7, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2025-09-08
+5408,Pari,Singh,pari.singh408@example.com,+919000000408,"8, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2025-09-19
+5409,Rudra,Bansal,rudra.bansal409@example.com,+919000000409,"9, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2025-09-30
+5410,Tara,Kumar,tara.kumar410@example.com,+919000000410,"10, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2025-10-11
+5411,Ayaan,Das,ayaan.das411@example.com,+919000000411,"11, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2025-10-22
+5412,Nisha,Shah,nisha.shah412@example.com,+919000000412,"12, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2025-11-02
+5413,Karthik,Verma,karthik.verma413@example.com,+919000000413,"13, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2025-11-13
+5414,Pooja,Joshi,pooja.joshi414@example.com,+919000000414,"14, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2025-11-24
+5415,Rohan,Pillai,rohan.pillai415@example.com,+919000000415,"15, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2025-12-05
+5416,Sneha,Nair,sneha.nair416@example.com,+919000000416,"16, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2025-12-16
+5417,Varun,Mishra,varun.mishra417@example.com,+919000000417,"17, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2025-12-27
+5418,Kavya,Fernandes,kavya.fernandes418@example.com,+919000000418,"18, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2026-01-07
+5419,Rahul,Rao,rahul.rao419@example.com,+919000000419,"19, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2026-01-18
+5420,Neha,Menon,neha.menon420@example.com,+919000000420,"20, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2026-01-29
+5421,Aarav,Sharma,aarav.sharma421@example.com,+919000000421,"21, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2026-02-09
+5422,Diya,Gupta,diya.gupta422@example.com,+919000000422,"22, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2026-02-20
+5423,Vihaan,Chowdhury,vihaan.chowdhury423@example.com,+919000000423,"23, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2026-03-03
+5424,Ananya,Reddy,ananya.reddy424@example.com,+919000000424,"24, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2026-03-14
+5425,Ishaan,Iyer,ishaan.iyer425@example.com,+919000000425,"25, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2026-03-25
+5426,Meera,Kulkarni,meera.kulkarni426@example.com,+919000000426,"26, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2026-04-05
+5427,Aditya,Patel,aditya.patel427@example.com,+919000000427,"27, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2026-04-16
+5428,Saanvi,Singh,saanvi.singh428@example.com,+919000000428,"28, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2026-04-27
+5429,Arjun,Bansal,arjun.bansal429@example.com,+919000000429,"29, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2026-05-08
+5430,Aadhya,Kumar,aadhya.kumar430@example.com,+919000000430,"30, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2026-05-19
+5431,Reyansh,Das,reyansh.das431@example.com,+919000000431,"31, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2026-05-30
+5432,Kiara,Shah,kiara.shah432@example.com,+919000000432,"32, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2026-06-10
+5433,Kabir,Verma,kabir.verma433@example.com,+919000000433,"33, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2026-06-21
+5434,Ira,Joshi,ira.joshi434@example.com,+919000000434,"34, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2026-07-02
+5435,Atharv,Pillai,atharv.pillai435@example.com,+919000000435,"35, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2026-07-13
+5436,Myra,Nair,myra.nair436@example.com,+919000000436,"36, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2026-07-24
+5437,Dev,Mishra,dev.mishra437@example.com,+919000000437,"37, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2020-01-08
+5438,Pari,Fernandes,pari.fernandes438@example.com,+919000000438,"38, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2020-01-19
+5439,Rudra,Rao,rudra.rao439@example.com,+919000000439,"39, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2020-01-30
+5440,Tara,Menon,tara.menon440@example.com,+919000000440,"40, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2020-02-10
+5441,Ayaan,Sharma,ayaan.sharma441@example.com,+919000000441,"41, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-02-21
+5442,Nisha,Gupta,nisha.gupta442@example.com,+919000000442,"42, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-03-03
+5443,Karthik,Chowdhury,karthik.chowdhury443@example.com,+919000000443,"43, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-03-14
+5444,Pooja,Reddy,pooja.reddy444@example.com,+919000000444,"44, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-03-25
+5445,Rohan,Iyer,rohan.iyer445@example.com,+919000000445,"45, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-04-05
+5446,Sneha,Kulkarni,sneha.kulkarni446@example.com,+919000000446,"46, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-04-16
+5447,Varun,Patel,varun.patel447@example.com,+919000000447,"47, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-04-27
+5448,Kavya,Singh,kavya.singh448@example.com,+919000000448,"48, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-05-08
+5449,Rahul,Bansal,rahul.bansal449@example.com,+919000000449,"49, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-05-19
+5450,Neha,Kumar,neha.kumar450@example.com,+919000000450,"50, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2020-05-30
+5451,Aarav,Das,aarav.das451@example.com,+919000000451,"51, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2020-06-10
+5452,Diya,Shah,diya.shah452@example.com,+919000000452,"52, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2020-06-21
+5453,Vihaan,Verma,vihaan.verma453@example.com,+919000000453,"53, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2020-07-02
+5454,Ananya,Joshi,ananya.joshi454@example.com,+919000000454,"54, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2020-07-13
+5455,Ishaan,Pillai,ishaan.pillai455@example.com,+919000000455,"55, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2020-07-24
+5456,Meera,Nair,meera.nair456@example.com,+919000000456,"56, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2020-08-04
+5457,Aditya,Mishra,aditya.mishra457@example.com,+919000000457,"57, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2020-08-15
+5458,Saanvi,Fernandes,saanvi.fernandes458@example.com,+919000000458,"58, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2020-08-26
+5459,Arjun,Rao,arjun.rao459@example.com,+919000000459,"59, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2020-09-06
+5460,Aadhya,Menon,aadhya.menon460@example.com,+919000000460,"60, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2020-09-17
+5461,Reyansh,Sharma,reyansh.sharma461@example.com,+919000000461,"61, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2020-09-28
+5462,Kiara,Gupta,kiara.gupta462@example.com,+919000000462,"62, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2020-10-09
+5463,Kabir,Chowdhury,kabir.chowdhury463@example.com,+919000000463,"63, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2020-10-20
+5464,Ira,Reddy,ira.reddy464@example.com,+919000000464,"64, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2020-10-31
+5465,Atharv,Iyer,atharv.iyer465@example.com,+919000000465,"65, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2020-11-11
+5466,Myra,Kulkarni,myra.kulkarni466@example.com,+919000000466,"66, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2020-11-22
+5467,Dev,Patel,dev.patel467@example.com,+919000000467,"67, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2020-12-03
+5468,Pari,Singh,pari.singh468@example.com,+919000000468,"68, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2020-12-14
+5469,Rudra,Bansal,rudra.bansal469@example.com,+919000000469,"69, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2020-12-25
+5470,Tara,Kumar,tara.kumar470@example.com,+919000000470,"70, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2021-01-05
+5471,Ayaan,Das,ayaan.das471@example.com,+919000000471,"71, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2021-01-16
+5472,Nisha,Shah,nisha.shah472@example.com,+919000000472,"72, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2021-01-27
+5473,Karthik,Verma,karthik.verma473@example.com,+919000000473,"73, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2021-02-07
+5474,Pooja,Joshi,pooja.joshi474@example.com,+919000000474,"74, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-02-18
+5475,Rohan,Pillai,rohan.pillai475@example.com,+919000000475,"75, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-03-01
+5476,Sneha,Nair,sneha.nair476@example.com,+919000000476,"76, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-03-12
+5477,Varun,Mishra,varun.mishra477@example.com,+919000000477,"77, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-03-23
+5478,Kavya,Fernandes,kavya.fernandes478@example.com,+919000000478,"78, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-04-03
+5479,Rahul,Rao,rahul.rao479@example.com,+919000000479,"79, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-04-14
+5480,Neha,Menon,neha.menon480@example.com,+919000000480,"80, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-04-25
+5481,Aarav,Sharma,aarav.sharma481@example.com,+919000000481,"81, Sample Road",Hyderabad,Telangana,500001,RETAIL,ACTIVE,2021-05-06
+5482,Diya,Gupta,diya.gupta482@example.com,+919000000482,"82, Sample Road",Bengaluru,Karnataka,560001,SMALL_BUSINESS,ACTIVE,2021-05-17
+5483,Vihaan,Chowdhury,vihaan.chowdhury483@example.com,+919000000483,"83, Sample Road",Chennai,Tamil Nadu,600001,ENTERPRISE,ACTIVE,2021-05-28
+5484,Ananya,Reddy,ananya.reddy484@example.com,+919000000484,"84, Sample Road",Pune,Maharashtra,411001,PREMIUM,INACTIVE,2021-06-08
+5485,Ishaan,Iyer,ishaan.iyer485@example.com,+919000000485,"85, Sample Road",Mumbai,Maharashtra,400001,RETAIL,ACTIVE,2021-06-19
+5486,Meera,Kulkarni,meera.kulkarni486@example.com,+919000000486,"86, Sample Road",Vijayawada,Andhra Pradesh,520001,SMALL_BUSINESS,ACTIVE,2021-06-30
+5487,Aditya,Patel,aditya.patel487@example.com,+919000000487,"87, Sample Road",Visakhapatnam,Andhra Pradesh,530001,ENTERPRISE,ACTIVE,2021-07-11
+5488,Saanvi,Singh,saanvi.singh488@example.com,+919000000488,"88, Sample Road",Delhi,Delhi,110001,PREMIUM,INACTIVE,2021-07-22
+5489,Arjun,Bansal,arjun.bansal489@example.com,+919000000489,"89, Sample Road",Kochi,Kerala,682001,RETAIL,ACTIVE,2021-08-02
+5490,Aadhya,Kumar,aadhya.kumar490@example.com,+919000000490,"90, Sample Road",Jaipur,Rajasthan,302001,SMALL_BUSINESS,ACTIVE,2021-08-13
+5491,Reyansh,Das,reyansh.das491@example.com,+919000000491,"91, Sample Road",Hyderabad,Telangana,500001,ENTERPRISE,ACTIVE,2021-08-24
+5492,Kiara,Shah,kiara.shah492@example.com,+919000000492,"92, Sample Road",Bengaluru,Karnataka,560001,PREMIUM,INACTIVE,2021-09-04
+5493,Kabir,Verma,kabir.verma493@example.com,+919000000493,"93, Sample Road",Chennai,Tamil Nadu,600001,RETAIL,ACTIVE,2021-09-15
+5494,Ira,Joshi,ira.joshi494@example.com,+919000000494,"94, Sample Road",Pune,Maharashtra,411001,SMALL_BUSINESS,ACTIVE,2021-09-26
+5495,Atharv,Pillai,atharv.pillai495@example.com,+919000000495,"95, Sample Road",Mumbai,Maharashtra,400001,ENTERPRISE,ACTIVE,2021-10-07
+5496,Myra,Nair,myra.nair496@example.com,+919000000496,"96, Sample Road",Vijayawada,Andhra Pradesh,520001,PREMIUM,INACTIVE,2021-10-18
+5497,Dev,Mishra,dev.mishra497@example.com,+919000000497,"97, Sample Road",Visakhapatnam,Andhra Pradesh,530001,RETAIL,ACTIVE,2021-10-29
+5498,Pari,Fernandes,pari.fernandes498@example.com,+919000000498,"98, Sample Road",Delhi,Delhi,110001,SMALL_BUSINESS,ACTIVE,2021-11-09
+5499,Rudra,Rao,rudra.rao499@example.com,+919000000499,"99, Sample Road",Kochi,Kerala,682001,ENTERPRISE,ACTIVE,2021-11-20
+5500,Tara,Menon,tara.menon500@example.com,+919000000500,"100, Sample Road",Jaipur,Rajasthan,302001,PREMIUM,INACTIVE,2021-12-01
